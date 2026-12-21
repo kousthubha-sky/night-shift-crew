@@ -7,7 +7,7 @@ Judges look for four things in the video: Tirion building the project, the agent
 | Time | Show | Say |
 |---|---|---|
 | 0:00–0:15 | secsuite-cli open issues list in SonarQube Cloud | "Every repo has dozens of small SonarQube issues nobody fixes. Night Shift Crew fixes them while I sleep, and only keeps what it can prove." |
-| 0:15–0:50 | Sped-up clips of Tirion: the `/plan` output, then Tirion writing the workflow and fixing a SonarQube finding in its own code | "I built it with Tirion. It planned the crew, wrote it, and its SonarQube checks caught issues in its own code as it went." |
+| 0:15–0:50 | Sped-up clips of Tirion adding the HTML morning report, with its SonarQube checks running | "Tirion is the crew's fixer, and I also use it to build on the crew. Here it adds the HTML report, and its SonarQube checks review its own code as it goes." |
 | 0:50–1:00 | night-shift-crew project in SonarQube Cloud, quality gate Passed on main | "The crew's own repo passes the quality gate on main." |
 | 1:00–1:40 | `npm start`, run.log scrolling: triage picks issues, Tirion fixes one, tests run, reviewer says keep, commit | "Three roles on Omega. A triage agent picks safe issues. Tirion fixes one at a time in a local clone. The test suite runs, and a reviewer agent checks the diff. A fix is kept only if tests pass, the diff is small, and the reviewer agrees." |
 | 1:40–2:15 | Pull-the-plug: close the terminal mid-fix, run `npm start`, log line "resumed AZ… from checkpoint, next: fix" | "Here's the plug test. I kill it in the middle of a fix. On restart, Omega's checkpoint resumes that issue at the fix step, and nothing finished is redone." |
@@ -22,7 +22,7 @@ Night Shift Crew fixes safe SonarQube issues overnight and only keeps what it ca
 
 Last night: <N> issues attempted, <K> kept, <R> reverted, <restarts> restart(s), tests green at <time>.
 
-Built with Tirion (main coding tool, with SonarQube checks), Omega (@future-agi/omega-core). Claude wrote the planning docs.
+Built with Tirion (the overnight fixer, and for new features with its SonarQube checks) and Omega (@future-agi/omega-core). Claude Code wrote the planning docs and the first version of the crew's code.
 
 ## Post drafts (optional, for the Keychron prize; post them yourself before 11:59 PM Wed)
 

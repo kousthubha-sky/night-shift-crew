@@ -1,0 +1,26 @@
+{
+  "note": "Demo fixture in the shape of SonarQube Cloud's /api/issues/search response. The demo field tells the demo fixer what edit to make; real issues don't have it.",
+  "total": 7,
+  "issues": [
+    { "key": "DEMO-1", "rule": "javascript:S1481", "severity": "MINOR", "type": "CODE_SMELL", "component": "demo:src/util.js", "line": 2,
+      "message": "Remove the declaration of the unused 'unused' variable.", "effort": "5min",
+      "demo": { "file": "src/util.js", "find": "  const unused = 42;\n", "replace": "" } },
+    { "key": "DEMO-2", "rule": "javascript:S3512", "severity": "MINOR", "type": "CODE_SMELL", "component": "demo:src/names.js", "line": 2,
+      "message": "Prefer a template literal over string concatenation.", "effort": "1min",
+      "demo": { "file": "src/names.js", "find": "\"Hello, \" + name;", "replace": "`Hello, ${name}`;" } },
+    { "key": "DEMO-3", "rule": "javascript:S1126", "severity": "MAJOR", "type": "CODE_SMELL", "component": "demo:src/util.js", "line": 8,
+      "message": "Simplify this return statement.", "effort": "2min",
+      "demo": { "file": "src/util.js", "find": "return total(items) / items.length;", "replace": "return total(items);" } },
+    { "key": "DEMO-4", "rule": "javascript:S125", "severity": "MAJOR", "type": "CODE_SMELL", "component": "demo:src/util.js", "line": 10,
+      "message": "Remove this commented out code.", "effort": "5min",
+      "demo": { "file": "src/util.js", "find": "// const legacyTotal = 0;\n", "replace": "" } },
+    { "key": "DEMO-5", "rule": "javascript:S138", "severity": "MAJOR", "type": "CODE_SMELL", "component": "demo:src/names.js", "line": 1,
+      "message": "This function has too many lines.", "effort": "20min",
+      "demo": { "file": "src/names.js", "appendLines": 120 } },
+    { "key": "DEMO-6", "rule": "javascript:S100", "severity": "MINOR", "type": "CODE_SMELL", "component": "demo:src/names.js", "line": 1,
+      "message": "Rename this function, which is part of the package's public API.", "effort": "5min",
+      "demo": { "file": "src/names.js", "find": "greet", "replace": "sayHello" } },
+    { "key": "DEMO-7", "rule": "javascript:S2068", "severity": "BLOCKER", "type": "VULNERABILITY", "component": "demo:src/util.js", "line": 1,
+      "message": "Review this potentially hard-coded password.", "effort": "30min" }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "night-shift-crew",
+  "version": "0.1.0",
+  "description": "An Omega agent team that fixes safe SonarQube issues overnight and keeps only what it can prove.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Kousthubha Yadiyala",
+  "engines": { "node": ">=22.18.0" },
+  "bin": { "night-shift": "bin/night-shift.js" },
+  "scripts": {
+    "start": "node bin/night-shift.js start",
+    "demo": "node scripts/demo.js",
+    "report": "node bin/night-shift.js report",
+    "status": "node bin/night-shift.js status",
+    "doctor": "node bin/night-shift.js doctor",
+    "plug-test": "node scripts/plug-test.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0",
+    "dotenv": "^18.0.10"
+  }
+}

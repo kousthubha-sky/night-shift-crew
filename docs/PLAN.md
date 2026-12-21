@@ -1,6 +1,6 @@
-# Night Shift Crew: build spec
+# Night Shift Crew: design
 
-This is the spec Tirion builds from. Plan first, then build in the order of the milestones at the end. Keep the README in step with what is actually built.
+The spec the crew was built from. The README describes what exists now; where the two differ, the README is right.
 
 ## The chore
 
@@ -48,7 +48,7 @@ Triage is its own small workflow at the start of the shift, checkpointed the sam
 - Shift id is the local date when the shift started, e.g. `2026-12-22`. If `runs/<today or yesterday>/state.json` exists with `status: "running"`, resume it instead of starting a new one. Count and log every restart with the resume point.
 - Clone the target into `work/target` once (or `git fetch` + reuse), create branch `night-shift/<shiftId>` from the default branch. Never push. Never touch any other folder.
 - Fetch issues, filter, triage, then work the list one issue at a time, at most one issue every `ISSUE_PACE_MINUTES`.
-- When the list is done, patrol until the shift ends: every `PATROL_MINUTES`, re-run the full test suite on the branch (to prove the night's commits still pass together) and re-fetch issues to pick up anything new. If the suite fails, find the last kept commit that broke it by reverting kept commits newest-first until green, and record it under Needs you.
+- When the list is done, patrol until the shift ends: every `PATROL_MINUTES`, re-run the full test suite on the branch (to prove the night's commits still pass together). If the suite fails, find the last kept commit that broke it by reverting kept commits newest-first until green, and record it under Needs you.
 - Write a heartbeat line every `HEARTBEAT_MINUTES` so the log shows continuous unattended work.
 - Stop after `SHIFT_HOURS`, write the morning report, set state `status: "done"`.
 - Handle SIGINT/SIGTERM: finish writing state, log `stopping`, exit. A SIGKILL or power cut must also be safe, because every state write is atomic.

@@ -1,10 +1,13 @@
 # Instructions for coding agents in this repo
 
-You are building Night Shift Crew, an Omega agent team that fixes safe SonarQube issues overnight on a local clone of a target repo and writes a morning report.
+Night Shift Crew is an Omega agent team that fixes safe SonarQube issues overnight on a local clone of a target repo and writes a morning report.
 
-Read these before you plan or write code:
-1. `docs/PLAN.md`: the spec, milestones and acceptance tests. Build in milestone order and commit after each one.
-2. `docs/omega-notes.md`: verified Omega, Tirion and SonarQube API facts. Use them instead of guessing package names, imports or flags.
+Read these before you change code:
+1. `README.md`: what exists, the code map, and how to run it.
+2. `docs/PLAN.md`: the design and its safety rules.
+3. `docs/omega-notes.md`: verified Omega, Tirion and SonarQube API facts. Use them instead of guessing package names, imports or flags.
+
+Before every commit run `npm test` and `npm run plug-test`; both must pass.
 
 Rules:
 - Node.js 22.18+, plain ESM JavaScript, `node:test` for tests. No TypeScript build step.
